@@ -16,6 +16,8 @@ public class Main {
         compra1.mostrarcompra();
         System.out.println("\nTotal a pagar: $"+compra1.calculartotal());
 
+        p4.mostrarinfo();
+
 
 
 
